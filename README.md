@@ -63,6 +63,12 @@ There is no network, no database and no user account.
 
 C++17 is sufficient to compile the file. The source uses `iostream`, `fstream`, `sstream` and `iomanip`. It is a single translation unit.
 
+## Screenshot
+
+![Console TEST DATA from a local run of GestioneCassa.cpp](docs/console-test-data.webp)
+
+The figures in the image are synthetic. They are not operational cash records.
+
 ## Sample input and output
 
 **TEST DATA.** The transcript below is from a local run of the published `GestioneCassa.cpp`, compiled with `g++ -std=c++17`, using synthetic amounts. These figures are not operational cash records. The program does not echo keystrokes, so the typed input and the captured output are shown separately.
